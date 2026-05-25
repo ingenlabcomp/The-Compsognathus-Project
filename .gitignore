@@ -1,0 +1,9 @@
+*.fna
+*.zip
+*.nhr
+*.nin
+*.nsq
+croc_db.*
+ncbi_dataset.zip*.fna
+*.zip
+croc_db.*

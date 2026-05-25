@@ -1,0 +1,3 @@
+93abe0e99c0539b93aa90128c142daca  ncbi_dataset/data/assembly_data_report.jsonl
+32944a55925605cac0fdb1338b342989  ncbi_dataset/data/GCF_001723895.1/GCF_001723895.1_CroPor_comp1_genomic.fna
+b9c28bd6db902a059c68663b74d92286  ncbi_dataset/data/dataset_catalog.json
